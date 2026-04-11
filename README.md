@@ -1,4 +1,10 @@
 # CyberSec Copilot Enterprise
+## Live Demo (Local)
+
+Run locally and access:
+
+Frontend: http://localhost:5173  
+API Docs: http://127.0.0.1:8000/docs
 
 An AI-powered Security Operations Center (SOC) platform designed to simulate real-world cybersecurity workflows including incident detection, analysis, and automated triage.
 
